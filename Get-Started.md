@@ -35,7 +35,7 @@ namespace YourApplication
 {
     public class IgdbConfiguration : IIgdbClientConfiguration
     {
-        public Uri Url => new Uri("https://api-v3.igdb.com");
+        public Uri IgdbUrl => new Uri("https://api-v3.igdb.com");
 
         public string UserToken => "YourIGDBApiUserKey"
     }
